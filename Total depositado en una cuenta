@@ -1,0 +1,21 @@
+class Cuenta: 
+  def __init__(self). 
+    self.saldo = 0
+    self.total_depositado = 0 # Nueva variable para rastrear el total depositado
+  def depositar(self, cantidad):
+    if cantidad > 0: 
+      self.saldo += cantidad 
+      self.total_depositado += cantidad # Actualiza el total depositado
+      print(f"Depósito de {Cantidad} realizado. Saldo actual: {self.sado}. Total depositado: {self.total_depositado}")
+    else: 
+      print("La cantidad a depositar debe ser positiva.")
+
+   def retirar(self, cantidad): 
+     if cantidad > 0: 
+      if self.saldo >= cantidad: 
+        self.sando -= cantidad 
+        print(f"Retiro de {cantidad} reliazado. Saldo actual: {self.saldo}")
+       else: 
+        print("Saldo insuficiente.")
+     else: 
+       print("La cantidad a retirar debe ser positiva.")
